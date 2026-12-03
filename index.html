@@ -1,6 +1,25 @@
 <!doctype html>
 <html lang="en">
   <head>
+    
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  OneSignalDeferred.push(async function(OneSignal) {
+    await OneSignal.init({
+      appId: "86f42a89-a369-4029-92ea-8b482590730b",
+      safari_web_id: "web.onesignal.auto.5d451968-8243-4fe2-88cd-3c94a5f2a4fc",
+      serviceWorkerPath: "/Fruitvilla-website/OneSignalSDKWorker.js",
+      serviceWorkerParam: {
+        scope: "/Fruitvilla-website/"
+      },
+      notifyButton: {
+        enable: true,
+      },
+    });
+  });
+</script>
+
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
